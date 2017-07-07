@@ -7,4 +7,4 @@ Welcome to the chat-websocket wiki!
 
 ### Data models
 
-- [[User profile|]]
+- [[User profile|Data-model:-user-profile]]
