@@ -5,7 +5,7 @@ Free plan allows for 500MB of data which is fine for dev purposes for all data.
 
 ##### Connection details:
 
-Url: ds153413.mlab.com:53413
-Database name: chat_users
-Username: chat_backend
+Url: ds153413.mlab.com:53413  
+Database name: chat_users  
+Username: chat_backend  
 Password: zaq1@WSX
