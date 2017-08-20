@@ -8,3 +8,7 @@ Welcome to the chat-websocket wiki!
 ### Data models
 
 - [[User profile|Data-model:-user-profile]]
+
+### Databases
+
+- [[Database connection details|Database-connection]]
